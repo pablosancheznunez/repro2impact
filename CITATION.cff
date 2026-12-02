@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use the REPRO2IMPACT study materials, data or code, please cite them as below."
 type: software
 title: "REPRO2IMPACT: transparency practices and the academic and social impact of research (study protocol, pipeline and data)"
-version: 0.1.0
+version: 0.1.1
 date-released: 2026-11-03
 authors:
   - family-names: "Sánchez-Núñez"
