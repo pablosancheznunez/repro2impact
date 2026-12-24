@@ -13,7 +13,6 @@ REPRO2IMPACT develops open, transparent and verifiable ways of documenting repro
 | **OpenResearchMetrics** | Nine open science indicators in five families (availability, accessibility, reuse, declared reproducibility, methodological transparency), each reported on its own with its evidence and limits; no composite score | [Archived version](https://doi.org/10.5281/zenodo.23881633) | [10.5281/zenodo.23881633](https://doi.org/10.5281/zenodo.23881633) |
 | **ReproImage** | Integrity, provenance and reproducibility checks for scientific images: identical files, identical pixels and visually similar images in eight orientations, with RO-Crate provenance; Python tool and R package | [Archived version](https://doi.org/10.5281/zenodo.23881635) | [10.5281/zenodo.23881635](https://doi.org/10.5281/zenodo.23881635) |
 | **Narrative CV Crosswalk** | Links the sections of narrative CVs (R4RI, Spanish CVA) to the evidence held by ORCID, OpenAlex, DataCite and OpenAIRE, showing what infrastructures can document and what only the researcher can tell; web tool and R package | [Archived version](https://doi.org/10.5281/zenodo.23881631) | [10.5281/zenodo.23881631](https://doi.org/10.5281/zenodo.23881631) |
-| **research-tools-ops** | Shared maintenance that keeps the tools working with minimal human time while every scientific change waits for review | [Code](https://github.com/pablosancheznunez/research-tools-ops) | [10.5281/zenodo.23881629](https://doi.org/10.5281/zenodo.23881629) |
 
 ## Empirical study
 
